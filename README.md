@@ -1,4 +1,1 @@
-# Buy-In-Benue
-# comming soon
-# More Ideas Loading!
-# Happy Vacation!
+Buy-in-Buy(BIB) It is providing Benue people with daily needs door-to-door and delivery Benue agricultural produce across border thereby maintaining as a "Food Basket Of the Nation" and increasing the income of Benue farmers.  
