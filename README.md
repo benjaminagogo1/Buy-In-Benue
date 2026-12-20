@@ -1,1 +1,3 @@
-Buy-in-Buy (BIB) is a platform(app and web-based) designed to provide residents of Benue State with convenient access to everyday essential goods through door-to-door delivery. It also connects Benue agricultural producers to markets beyond the state's borders, promoting the distribution of locally produced agricultural goods, strengthening farmers' incomes, and reinforcing Benue State's identity as the "Food Basket of the Nation"
+Buy-in-Benue (BIB) is a web and mobile commerce platform designed to provide residents of Benue State with convenient access to everyday essential goods through door-to-door delivery.
+
+Beyond serving local consumers, BIB connects Benue’s agricultural producers to markets beyond the state’s borders, facilitating the distribution of locally produced agricultural goods, improving farmers’ incomes, and reinforcing Benue State’s identity as the “Food Basket of the Nation.”
